@@ -1,0 +1,2 @@
+27c1b4424ed728dbae069a3fe96a4d50f15d0ea1bf684211d6060482a084e87c  InvoiceOCR-Windows-x64.zip
+2a0cbd2d622bd3ea5faa032c386a47ab1d75f0eb4f0bd8ac8214e1901c2eb5d4  InvoiceOCR-macOS-arm64.zip
